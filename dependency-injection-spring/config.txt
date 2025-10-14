@@ -1,0 +1,2 @@
+net.anouar.ext.DaoImplV2
+net.anouar.metier.MetierImpl
