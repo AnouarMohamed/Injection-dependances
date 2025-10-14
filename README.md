@@ -1,6 +1,6 @@
 # TP – Injection de dépendances avec Spring
 
-## 🎯 Objectif du TP
+## Objectif du TP
 Ce travail pratique a pour objectif de comprendre et de mettre en œuvre le principe **d’injection de dépendances** (Inversion of Control – IoC) en Java.  
 L’idée est d’apprendre à construire une application **souple**, **modulaire** et **facile à maintenir** en séparant les différentes couches logiques : **DAO**, **Métier** et **Présentation**.
 
