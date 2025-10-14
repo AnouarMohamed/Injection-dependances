@@ -12,27 +12,6 @@ Au cours du TP, on explore plusieurs approches :
 
 ---
 
-## Structure du projet
-dependency-injection-spring/
-│
-├── src/
-│ ├── main/
-│ │ ├── java/
-│ │ │ ├── org/example/dao/
-│ │ │ │ └── IDao.java, DaoImpl.java
-│ │ │ ├── org/example/metier/
-│ │ │ │ └── IMetier.java, MetierImpl.java
-│ │ │ └── org/example/presentation/
-│ │ │ ├── PresentationStatic.java
-│ │ │ ├── PresentationDynamic.java
-│ │ │ ├── PresentationSpringXML.java
-│ │ │ └── PresentationSpringAnnotation.java
-│ │ └── resources/
-│ │ └── applicationContext.xml
-│ └── test/
-│
-└── pom.xml
-
 Chaque dossier correspond à une **couche bien définie** de l’application :
 - **DAO (Data Access Object)** : responsable de la récupération ou de la simulation des données.  
 - **Métier (Service)** : contient la logique de traitement.  
